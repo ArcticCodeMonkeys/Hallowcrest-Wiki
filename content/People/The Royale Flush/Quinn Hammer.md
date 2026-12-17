@@ -1,6 +1,6 @@
 ![[Quinn Hammer.jpg]]
 
-Bartender, bruiser, enforcer, and body guard for [[The Royale Flush]]. Member of [[The Menagerie]] █████ Calm and non-chalant. Sometimes appears at [[Black and Blue]] to spar with [[Roger Parks]], [[Visi Parks]], and other patrons. Brother of [[Ardwin Hammer]].
+Bartender, bruiser, enforcer, and body guard for [[The Royale Flush]]. █████ Calm and non-chalant. Sometimes appears at [[Black and Blue]] to spar with [[Roger Parks]], [[Visi Parks]], and other patrons. Brother of [[Ardwin Hammer]].
 
 █████
 █████
